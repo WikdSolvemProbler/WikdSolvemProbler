@@ -7,7 +7,7 @@
   "source": "https://github.com/WikdSolvemProbler/coderprint",
   "methodology": "https://github.com/WikdSolvemProbler/coderprint#how-it-counts"
  },
- "as_of": "2026-12-10",
+ "as_of": "2026-12-11",
  "account": {
   "login": "WikdSolvemProbler",
   "profile": "https://github.com/WikdSolvemProbler"
@@ -17,7 +17,7 @@
   "name": "all time",
   "days": null,
   "from": null,
-  "to": "2026-12-10",
+  "to": "2026-12-11",
   "definition": "#/definitions/day"
  },
  "scope": {
@@ -60,36 +60,36 @@
  },
  "quantity": {
   "written_loc": {
-   "value": 2132767,
+   "value": 2182774,
    "unit": "lines of code",
    "provenance": "measured",
    "definition": "#/definitions/written",
    "approximate_loc": 110587
   },
   "in_use_loc": {
-   "value": 915603,
+   "value": 915664,
    "unit": "lines of code",
    "provenance": "measured",
    "definition": "#/definitions/in_use",
    "equals": "production_loc + test_loc",
    "approximate_loc": 0,
    "traced_loc": 884997,
-   "matched_by_text_loc": 30606
+   "matched_by_text_loc": 30667
   },
   "production_loc": {
-   "value": 538534,
+   "value": 538545,
    "unit": "lines of code",
    "provenance": "measured",
    "definition": "#/definitions/production"
   },
   "test_loc": {
-   "value": 377069,
+   "value": 377119,
    "unit": "lines of code",
    "provenance": "measured",
    "definition": "#/definitions/test"
   },
   "retained_fraction": {
-   "value": 0.4293,
+   "value": 0.4195,
    "unit": "fraction",
    "provenance": "derived",
    "definition": "#/definitions/retained_fraction",
@@ -97,27 +97,27 @@
   },
   "as_drawn": {
    "provenance": "display",
-   "written": "2.1M",
+   "written": "2.2M",
    "in_use": "916k",
    "production": "539k",
    "tests": "377k",
-   "kept_percent": 43,
+   "kept_percent": 42,
    "production_percent": 25,
-   "test_percent": 18,
-   "kept_label": "43%",
+   "test_percent": 17,
+   "kept_label": "42%",
    "production_label": "25%",
-   "test_label": "18%"
+   "test_label": "17%"
   }
  },
  "activity": {
   "commits": {
-   "value": 4954,
+   "value": 5076,
    "unit": "commits",
    "provenance": "measured",
    "definition": "#/definitions/commit"
   },
   "active_days": {
-   "value": 106,
+   "value": 107,
    "unit": "days",
    "provenance": "measured",
    "definition": "#/definitions/active_day"
@@ -129,7 +129,7 @@
    "definition": "#/definitions/streak"
   },
   "current_streak_days": {
-   "value": 18,
+   "value": 19,
    "unit": "days",
    "provenance": "measured",
    "definition": "#/definitions/streak"
@@ -139,11 +139,11 @@
    "definition": "#/definitions/slice",
    "slices": 52,
    "from": "2026-03-06",
-   "to": "2026-12-10",
-   "days": 280,
-   "slice_days": 5.38,
-   "loc_written": [19032, 269, 0, 0, 0, 0, 0, 0, 379, 18878, 3832, 15165, 17908, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 49033, 29031, 115467, 246640, 282990, 39558, 41308, 24139, 109786, 380651, 125466, 157173, 13617, 7287, 9398, 13632, 122008, 290120],
-   "commits": [174, 19, 0, 0, 0, 0, 0, 0, 15, 397, 41, 32, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 35, 78, 290, 397, 431, 743, 159, 13, 88, 553, 238, 395, 76, 146, 65, 126, 265, 170],
+   "to": "2026-12-11",
+   "days": 281,
+   "slice_days": 5.4,
+   "loc_written": [19032, 269, 0, 0, 0, 0, 0, 0, 379, 22710, 0, 15165, 17908, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 49033, 35154, 109344, 247593, 291490, 30105, 44229, 56682, 81410, 456966, 42063, 159018, 12836, 6880, 10062, 15458, 120175, 338813],
+   "commits": [174, 19, 0, 0, 0, 0, 0, 0, 15, 438, 0, 32, 8, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 35, 79, 289, 411, 479, 681, 164, 12, 214, 486, 175, 416, 74, 138, 73, 174, 203, 287],
    "commits_before_span": 0,
    "loc_before_span": 0
   }
@@ -159,44 +159,44 @@
   "share_of_loc": [
    {
     "language": "Rust",
-    "loc": 1342939,
-    "share": 0.6297,
-    "as_drawn": "63%"
+    "loc": 1390562,
+    "share": 0.6371,
+    "as_drawn": "64%"
    },
    {
     "language": "Python",
-    "loc": 352164,
-    "share": 0.1651,
+    "loc": 352381,
+    "share": 0.1614,
     "as_drawn": "16%"
    },
    {
     "language": "Lean",
     "loc": 269664,
-    "share": 0.1264,
-    "as_drawn": "13%"
+    "share": 0.1235,
+    "as_drawn": "12%"
    },
    {
     "language": "TypeScript",
     "loc": 78323,
-    "share": 0.0367,
+    "share": 0.0359,
     "as_drawn": "4%"
    },
    {
     "language": "JavaScript",
     "loc": 45187,
-    "share": 0.0212,
+    "share": 0.0207,
     "as_drawn": "2%"
    },
    {
     "language": "Shell",
-    "loc": 26869,
-    "share": 0.0126,
+    "loc": 29036,
+    "share": 0.0133,
     "as_drawn": "1%"
    },
    {
     "language": "Other",
     "loc": 17621,
-    "share": 0.0083,
+    "share": 0.0081,
     "as_drawn": "<1%"
    }
   ],
@@ -204,9 +204,9 @@
    "provenance": "display",
    "definition": "#/definitions/language",
    "as_drawn": {
-    "Rust": "63%",
+    "Rust": "64%",
     "Python": "16%",
-    "Lean": "13%",
+    "Lean": "12%",
     "TypeScript": "4%",
     "JavaScript": "2%",
     "Shell": "1%",
@@ -218,13 +218,13 @@
    "definition": "#/definitions/slice",
    "unit": "lines of code",
    "loc": {
-    "Rust": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 26963, 25561, 71138, 203393, 2844, 285, 25926, 10281, 75441, 373737, 125326, 61112, 12076, 1492, 1430, 4540, 33987, 287407],
-    "Python": [19032, 269, 0, 0, 0, 0, 0, 0, 379, 18878, 3832, 0, 136, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 22023, 3470, 0, 3774, 20357, 31195, 9060, 2648, 33508, 4955, 66, 75120, 1509, 5243, 7740, 2962, 85673, 335],
-    "Lean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 259102, 7362, 3013, 0, 0, 0, 0, 0, 0, 0, 0, 0, 187, 0],
+    "Rust": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 26963, 31684, 65015, 203659, 2578, 285, 28822, 42809, 45611, 451527, 41942, 62957, 11119, 811, 2544, 5822, 32698, 333716],
+    "Python": [19032, 269, 0, 0, 0, 0, 0, 0, 379, 22710, 0, 0, 136, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 22023, 3470, 0, 4459, 28374, 22493, 9060, 2648, 35002, 3461, 66, 75120, 1685, 5499, 7308, 3303, 85332, 552],
+    "Lean": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 259495, 6969, 3013, 0, 0, 0, 0, 0, 0, 0, 0, 0, 187, 0],
     "TypeScript": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 9865, 16296, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 29, 0, 43980, 6793, 0, 0, 1360, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0],
-    "JavaScript": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4357, 599, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 18, 0, 0, 31147, 631, 409, 187, 6715, 0, 1123, 1, 0, 0, 0, 0, 0, 0, 0],
-    "Shell": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 11, 13, 56, 245, 161, 4470, 559, 16, 71, 17582, 0, 0, 0, 0, 1638, 2047],
-    "Other": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 943, 877, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 338, 1520, 0, 62, 1601, 25, 278, 820, 2, 3359, 32, 552, 228, 6130, 523, 331]
+    "JavaScript": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 4357, 599, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 18, 0, 0, 31149, 761, 277, 187, 6715, 0, 1123, 1, 0, 0, 0, 0, 0, 0, 0],
+    "Shell": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 11, 13, 282, 19, 161, 4510, 519, 35, 52, 17582, 0, 0, 0, 131, 1507, 4214],
+    "Other": [0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 943, 877, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 0, 338, 1520, 0, 62, 1626, 0, 278, 820, 2, 3359, 32, 570, 210, 6202, 451, 331]
    }
   }
  },
@@ -325,23 +325,23 @@
   }
  },
  "presentation": {
-  "theme": "sepia",
+  "theme": "sage",
   "themes": {
-   "light": "sepia",
-   "dark": "sepia-nite"
+   "light": "sage",
+   "dark": "sage-nite"
   },
   "palette": {
    "light": {
-    "bg": "#f1e9df",
-    "text": "#412e1d",
-    "muted": "#6e5b4b",
-    "line": "#d7c7ab"
+    "bg": "#e7ebe5",
+    "text": "#212d26",
+    "muted": "#59635b",
+    "line": "#c7cfbf"
    },
    "dark": {
-    "bg": "#100c08",
-    "text": "#ece3db",
-    "muted": "#aaa096",
-    "line": "#383028"
+    "bg": "#01110a",
+    "text": "#e8edeb",
+    "muted": "#8fa59c",
+    "line": "#22342d"
    }
   },
   "panels": {
